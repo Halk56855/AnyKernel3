@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=TouchDirtKernel by Ella :3
+kernel.string=Kernel by halk56855
 do.devicecheck=1
 do.modules=0
 do.systemless=1
