@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=Lake/Pond GKI Kernel (FinaSU + SUSFS)
+kernel.string=Lake/Pond GKI Kernel (FinaSU + SUSFS) by halk56855
 do.devicecheck=1
 do.modules=0
 do.systemless=1
@@ -33,16 +33,14 @@ set_perm_recursive 0 0 750 750 $RAMDISK/init* $RAMDISK/sbin;
 # boot shell variables
 BLOCK=boot;
 IS_SLOT_DEVICE=1;
-RAMDISK_COMPRESSION=auto;
+RAMDISK_COMPRESSION=none;
 PATCH_VBMETA_FLAG=auto;
 
 # import functions/variables and setup patching - see for reference (DO NOT REMOVE)
 . tools/ak3-core.sh;
 
 # boot install
-dump_boot; # use split_boot to skip ramdisk unpack, e.g. for devices with init_boot ramdisk
+split_boot;
 
-# no ramdisk edits needed for simple kernel flash
-
-write_boot; # use flash_boot to skip ramdisk repack, e.g. for devices with init_boot ramdisk
+flash_boot;
 ## end boot install
