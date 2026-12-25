@@ -4,17 +4,19 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=Kernel by halk56855
+kernel.string=Lake/Pond GKI Kernel (FinaSU + SUSFS)
 do.devicecheck=1
 do.modules=0
 do.systemless=1
 do.cleanup=1
 do.cleanuponabort=0
-device.name1=a04
-device.name2=a04m
-device.name3=SM-A045F
-device.name4=a045f
-device.name5=SM-A045M
+device.name1=lake
+device.name2=pond
+device.name3=lake_global
+device.name4=pond_global
+device.name5=Redmi 14C
+device.name6=POCO C75
+device.name7=Redmi A3 Pro
 supported.versions=
 supported.patchlevels=
 supported.vendorpatchlevels=
@@ -29,8 +31,8 @@ set_perm_recursive 0 0 750 750 $RAMDISK/init* $RAMDISK/sbin;
 } # end attributes
 
 # boot shell variables
-BLOCK=auto;
-IS_SLOT_DEVICE=0;
+BLOCK=boot;
+IS_SLOT_DEVICE=1;
 RAMDISK_COMPRESSION=auto;
 PATCH_VBMETA_FLAG=auto;
 
